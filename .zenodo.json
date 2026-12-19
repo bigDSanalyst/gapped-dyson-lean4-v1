@@ -1,0 +1,24 @@
+{
+  "title": "Gapped Dyson-Dirac Formalization (Lean 4)",
+  "upload_type": "software",
+  "publication_date": "2026-12-19",
+  "version": "v1.0",
+  "description": "Kernel-verified Lean 4 formalization (10 modules, 30 theorems, zero sorryAx) covering gapped Dyson expansions, operator-norm remainder bounds, sharp 2x2 Dirac secular limits, and discrete-time Cayley and Strang splitting renormalization.",
+  "creators": [
+    {
+      "name": "Maino III, Nicholas Clifford",
+      "affiliation": "Independent Researcher (bigDSanalyst)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "Dyson series",
+    "Dirac equation",
+    "secular renormalization",
+    "Cayley propagator",
+    "Strang splitting"
+  ],
+  "access_right": "open"
+}

@@ -1,0 +1,40 @@
+=== GappedDyson ===
+'GappedDyson.bDyson_eq_bCF' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== GappedDysonCrossover ===
+'GappedDyson.bDyson_crossover' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== GappedDysonSharpness ===
+'GappedDyson.bCF_tendsto_secular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.bDyson_tendsto_secular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.rhoSharp_tendsto_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== GappedDysonOperator ===
+'GappedDyson.opIBP_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.opDyson_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== GappedDysonMain ===
+'GappedDyson.opDyson_beats_duhamel' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== GappedDysonDirac ===
+'GappedDyson.diracUI_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.hasDerivAt_diracWI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.hasDerivAt_diracUI' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== GappedDysonDiracLimit ===
+'GappedDyson.diracUI_00_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.diracUI_11_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.diracUI_01_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.diracUI_10_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.tendsto_trace_diracUI' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== GappedDysonDiracSharpness ===
+'GappedDyson.opNorm_diracOp_le_frob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.opNorm_diracOp_diag_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.tendsto_opNorm_diracOp_diag_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.diracR1_opNorm_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.diracR1_ratio_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== GappedDysonDiracHigher ===
+'GappedDyson.diracD1_opNorm_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.diracD2Target_opNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.diracD2_opNorm_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== GappedDysonDiscrete ===
+'GappedDyson.kappaCayley_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.kappaCayley_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.kappaStrang_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.kappaStrang_eq_div_tan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.diracCayley_secular_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GappedDyson.diracStrang_secular_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
